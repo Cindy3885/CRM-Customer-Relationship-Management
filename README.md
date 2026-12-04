@@ -11,7 +11,7 @@ The system demonstrates how a small business can organise customer information, 
 
 The project focuses on practical CRM functionality and customer relationship management workflows.
 
-## View VANTIQ CRM here: 
+## View VANTIQ CRM here:  https://cindy3885.github.io/CRM-Customer-Relationship-Management/
 
 ## Key Features
 
